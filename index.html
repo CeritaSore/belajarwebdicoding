@@ -8,17 +8,18 @@
   </head>
   <body>
     <header>
-      <nav class="navbar">
+      <nav class="navbar" aria-label="Main Navigation">
         <a
           class="navbar-brand"
           href="https://www.dicoding.com/users/fajar23septianto/academies"
           >Fajar Septianto</a
         >
-        <button class="navbar-button">
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+        <label for="nav-toggle" class="navbar-button" aria-label="Toggle Menu">
           <span></span>
           <span></span>
           <span></span>
-        </button>
+        </label>
         <div class="navmenu">
           <a href="#home">Beranda</a>
           <a href="#about">Tentang</a>
@@ -30,35 +31,56 @@
       <div id="content">
         <article id="home">
           <h1>Halo, Saya Fajar Septianto.</h1>
-          <br />
+          <p class="subtitle">Frontend Developer Enthusiast</p>
           <p>
-            Ayo saling Kontak Untuk saling share tentang coding dan dunia tech.
+            Ayo saling terhubung untuk berbagi tentang coding dan dunia teknologi.
           </p>
-          <a href="#">Mulai Perkenalan</a>
+          <div class="cta-group">
+            <a href="#contact" class="btn-primary">Mulai Perkenalan</a>
+            <a href="#about" class="btn-secondary">Lihat Profil</a>
+          </div>
         </article>
         <article id="about">
-          <h1>Tentang</h1>
+          <h2>Tentang Saya</h2>
           <p>
-            Kenalin saya fajar. saya fresh graduate dari sebuah kampus swasta.
-            saya saat ini sedang magang disebuah perusahaan swasta untuk mencari
-            pengalaman dengan membuat sebuat aplikasi diperusahaan tersebut.
-            Saya punya sedikit pengalaman koding dengan html, css, dan
-            javascript. saya juga aktif belajar hal baru untuk eksplorasi skill
+            Kenalin saya Fajar. Saya fresh graduate dari sebuah kampus swasta.
+            Saat ini saya sedang magang di sebuah perusahaan swasta untuk mencari
+            pengalaman dengan membuat sebuah aplikasi di perusahaan tersebut.
+          </p>
+          <p>
+            Saya punya sedikit pengalaman coding dengan HTML, CSS, dan
+            JavaScript. Saya juga aktif belajar hal baru untuk mengeksplorasi skill
             yang belum pernah dimiliki sebelumnya.
           </p>
+          <div class="skills">
+            <span class="skill-tag">HTML</span>
+            <span class="skill-tag">CSS</span>
+            <span class="skill-tag">JavaScript</span>
+          </div>
         </article>
         <article id="contact">
-          <h1>Kontak Saya</h1>
+          <h2>Mari Terhubung</h2>
           <p>
-            saya saat ini sedang mencoba untuk membuat sebuah konten sharing di
-            threads. Teman-teman juga dapat menghubungi saya lewat email dan
-            telegram
+            Tertarik untuk kolaborasi atau sekadar ingin berdiskusi tentang teknologi? 
+            Jangan ragu untuk menghubungi saya. Saya selalu terbuka untuk peluang baru 
+            dan koneksi menarik.
           </p>
+          <div class="social-links">
+            <a href="mailto:your-email@example.com" class="social-link">
+              <span>📧</span> Email
+            </a>
+            <a href="https://t.me/yourusername" class="social-link" target="_blank" rel="noopener noreferrer">
+              <span>✈️</span> Telegram
+            </a>
+            <a href="https://threads.net/@yourusername" class="social-link" target="_blank" rel="noopener noreferrer">
+              <span>🧵</span> Threads
+            </a>
+          </div>
         </article>
       </div>
       <aside id="photosection">
         <div class="photos">
-          <img src="./profilepicture.png" alt="profilepicture" />
+          <img src="./profilepicture.png" alt="Foto Profil Fajar Septianto" />
         </div>
       </aside>
     </main>
